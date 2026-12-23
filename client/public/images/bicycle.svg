@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe3f2"/><stop offset="1" stop-color="#9ec3de"/></linearGradient>
+</defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<circle cx="640" cy="110" r="56" fill="#fff6d6"/>
+<rect y="508" width="800" height="92" fill="#6c7a73"/>
+<rect y="508" width="800" height="8" fill="#55625c"/>
+<ellipse cx="400" cy="512" rx="290" ry="14" fill="#000" opacity=".22"/>
+<g fill="none" stroke="#1d1d1d">
+<circle cx="240" cy="400" r="108" stroke-width="11"/>
+<circle cx="560" cy="400" r="108" stroke-width="11"/>
+</g>
+<g stroke="#8a8f8c" stroke-width="2">
+<line x1="132" y1="400" x2="348" y2="400"/><line x1="240" y1="292" x2="240" y2="508"/>
+<line x1="132" y1="400" x2="348" y2="400" transform="rotate(45 240 400)"/><line x1="132" y1="400" x2="348" y2="400" transform="rotate(-45 240 400)"/>
+<line x1="452" y1="400" x2="668" y2="400"/><line x1="560" y1="292" x2="560" y2="508"/>
+<line x1="452" y1="400" x2="668" y2="400" transform="rotate(45 560 400)"/><line x1="452" y1="400" x2="668" y2="400" transform="rotate(-45 560 400)"/>
+</g>
+<g fill="none" stroke="#1f6b6b" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+<path d="M240 400L335 262L500 256L390 400L240 400"/>
+<path d="M335 262L390 400"/>
+<path d="M500 256L560 400"/>
+<path d="M500 256L490 222L534 212"/>
+<path d="M335 262L335 232"/>
+</g>
+<line x1="306" y1="228" x2="366" y2="228" stroke="#1d1d1d" stroke-width="14" stroke-linecap="round"/>
+<circle cx="390" cy="400" r="24" fill="#c79a3b"/><circle cx="390" cy="400" r="9" fill="#1d1d1d"/>
+<circle cx="240" cy="400" r="12" fill="#1d1d1d"/><circle cx="560" cy="400" r="12" fill="#1d1d1d"/>
+</svg>

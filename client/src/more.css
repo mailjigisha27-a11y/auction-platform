@@ -1,0 +1,236 @@
+/* Styles for addresses, reviews, the watchlist and seller ratings */
+
+.btn-small {
+  padding: 7px 14px;
+  font-size: 13px;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #10281f;
+  border: 1px solid #10281f;
+}
+
+.btn-outline:hover {
+  background: #10281f;
+  color: #fff;
+}
+
+.address-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.address-card {
+  background: #fff;
+  border: 1px solid #dfe3dc;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.address-card p {
+  margin: 2px 0;
+}
+
+.address-card .btn {
+  margin-top: 10px;
+}
+
+.address-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.address-form .wide {
+  grid-column: 1 / -1;
+}
+
+.order-block {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed #dfe3dc;
+}
+
+.order-block .inline-form {
+  flex-wrap: wrap;
+}
+
+.order-block select {
+  flex: 1;
+  min-width: 200px;
+}
+
+.review-box input {
+  flex: 1;
+  min-width: 180px;
+}
+
+.stars {
+  color: #c79a3b;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.rating-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.watch-row {
+  margin: 4px 0 0;
+}
+
+.watch-grid-card {
+  position: relative;
+}
+
+.remove-watch {
+  margin: 0 16px 16px;
+}
+
+.review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.review-item {
+  background: #fff;
+  border: 1px solid #dfe3dc;
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.review-item p {
+  margin: 2px 0;
+}
+
+@media (max-width: 700px) {
+  .address-form {
+    grid-template-columns: 1fr;
+  }
+}
+/* Styles for addresses, reviews, the watchlist and seller ratings */
+
+.btn-small {
+  padding: 7px 14px;
+  font-size: 13px;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #10281f;
+  border: 1px solid #10281f;
+}
+
+.btn-outline:hover {
+  background: #10281f;
+  color: #fff;
+}
+
+.address-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.address-card {
+  background: #fff;
+  border: 1px solid #dfe3dc;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.address-card p {
+  margin: 2px 0;
+}
+
+.address-card .btn {
+  margin-top: 10px;
+}
+
+.address-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.address-form .wide {
+  grid-column: 1 / -1;
+}
+
+.order-block {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed #dfe3dc;
+}
+
+.order-block .inline-form {
+  flex-wrap: wrap;
+}
+
+.order-block select {
+  flex: 1;
+  min-width: 200px;
+}
+
+.review-box input {
+  flex: 1;
+  min-width: 180px;
+}
+
+.stars {
+  color: #c79a3b;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.rating-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.watch-row {
+  margin: 4px 0 0;
+}
+
+.watch-grid-card {
+  position: relative;
+}
+
+.remove-watch {
+  margin: 0 16px 16px;
+}
+
+.review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.review-item {
+  background: #fff;
+  border: 1px solid #dfe3dc;
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.review-item p {
+  margin: 2px 0;
+}
+
+@media (max-width: 700px) {
+  .address-form {
+    grid-template-columns: 1fr;
+  }
+}

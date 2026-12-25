@@ -1,4 +1,4 @@
-const BASE_URL = "http://localhost:5000/api";
+const BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
 
 export async function api(path, options = {}) {
   const { method = "GET", token, body } = options;
@@ -30,7 +30,6 @@ export async function api(path, options = {}) {
   }
 
   if (!res.ok) {
-    // Show the server's real message
     throw new Error(data?.message || "Something went wrong");
   }
 

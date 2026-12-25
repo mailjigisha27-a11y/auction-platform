@@ -35,6 +35,15 @@ If any step fails, nothing is changed.
 
 ## How to run
 
+**Optional: load demo auctions**
+
+```
+cd server
+npm run seed
+```
+
+This adds sample categories and 8 live auctions with pictures.
+
 You need Node.js and a MongoDB Atlas connection string.
 
 **Server**
